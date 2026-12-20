@@ -1,0 +1,10 @@
+.git
+.env
+vendor
+node_modules
+public/hot
+public/build
+storage/logs/*.log
+storage/app/private/inscriptions
+storage/app/private/sauvegardes
+tests
